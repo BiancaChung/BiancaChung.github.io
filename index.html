@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yu-Chan (Bianca) Chung</title>
+<meta name="description" content="Yu-Chan (Bianca) Chung, designer. Portfolio launching January 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@600&family=Inter:wght@400;500&display=swap">
+<style>
+:root {
+  --bg: #FCFCFA; --ink: #1A1A18; --muted: #67645E; --line: #E5E3DE; --sparkle: #EE8FAA;
+  --font-display: "Geist", "Inter", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+  --gutter: clamp(24px, 6vw, 80px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+::selection { background: #F8CCD9; }
+body {
+  margin: 0; min-height: 100vh; min-height: 100dvh;
+  display: flex; flex-direction: column; padding: var(--gutter);
+  background: var(--bg); color: var(--ink);
+  font: 400 1.125rem/1.6 var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+main {
+  flex: 1; display: flex; flex-direction: column; justify-content: center;
+  width: 100%; max-width: 680px; margin: 0 auto; padding: 10vh 0;
+}
+h1 {
+  margin: 0; text-wrap: balance;
+  font: 600 clamp(2.5rem, 1.4rem + 3.8vw, 4.25rem)/1.05 var(--font-display);
+  letter-spacing: -0.025em;
+}
+.sparkle { display: inline-block; width: .3em; height: .3em; margin-left: .15em; position: relative; top: -.95em; fill: var(--sparkle); }
+.who { margin: 24px 0 0; font-size: clamp(1.1875rem, 1.1rem + 0.3vw, 1.375rem); line-height: 1.5; max-width: 34rem; text-wrap: pretty; }
+.status { margin: 48px 0 0; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); }
+.status a { color: var(--ink); font-weight: 500; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.status a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+footer { width: 100%; max-width: 680px; margin: 0 auto; font-size: 1rem; color: var(--muted); }
+footer p { margin: 0; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Yu-Chan (Bianca) Chung&#8288;<svg class="sparkle" viewBox="0 0 24 24" aria-hidden="true"><path d="M12.2 1.8c.5 5.6 2.6 8.7 9.9 10.3-7.2 1.2-9.4 4.4-10 10.1-.7-5.8-2.9-8.8-10-10.2 7.2-1.5 9.4-4.6 10.1-10.2z"/></svg></h1>
+  <p class="who">Designer studying library and information science, and human-centered design, at National Taiwan University.</p>
+  <p class="status">Portfolio launching January 2027.
+  </p>
+</main>
+<footer><p>© 2026 Yu-Chan (Bianca) Chung</p></footer>
+</body>
+</html>
